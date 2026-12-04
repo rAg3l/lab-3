@@ -1,0 +1,17 @@
+/Users/rag3l/Documents/code/project/bin/Debug/net10.0/code
+/Users/rag3l/Documents/code/project/bin/Debug/net10.0/code.deps.json
+/Users/rag3l/Documents/code/project/bin/Debug/net10.0/code.runtimeconfig.json
+/Users/rag3l/Documents/code/project/bin/Debug/net10.0/code.dll
+/Users/rag3l/Documents/code/project/bin/Debug/net10.0/code.pdb
+/Users/rag3l/Documents/code/project/obj/Debug/net10.0/code.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rag3l/Documents/code/project/obj/Debug/net10.0/code.AssemblyInfoInputs.cache
+/Users/rag3l/Documents/code/project/obj/Debug/net10.0/code.AssemblyInfo.cs
+/Users/rag3l/Documents/code/project/obj/Debug/net10.0/code.csproj.CoreCompileInputs.cache
+/Users/rag3l/Documents/code/project/obj/Debug/net10.0/code.dll
+/Users/rag3l/Documents/code/project/obj/Debug/net10.0/refint/code.dll
+/Users/rag3l/Documents/code/project/obj/Debug/net10.0/code.pdb
+/Users/rag3l/Documents/code/project/obj/Debug/net10.0/code.genruntimeconfig.cache
+/Users/rag3l/Documents/code/project/obj/Debug/net10.0/ref/code.dll
+/Users/rag3l/Documents/code/project/bin/Debug/net10.0/11871-rick-rol.mp3
+/Users/rag3l/Documents/code/project/bin/Debug/net10.0/error.mp3
+/Users/rag3l/Documents/code/project/bin/Debug/net10.0/tf_nemesis.mp3
